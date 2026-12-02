@@ -1,9 +1,10 @@
 {
     "product":  "Knjigovodstvo",
-    "version":  "26.11.26.0-910",
-    "asset_name":  "KnjigovodstvoRV-2026-11-26-224158 (26.11.26.0-910).upg",
-    "download_url":  "https://github.com/SP-VOJVODIC/public/releases/download/26.11.26.0.910/KnjigovodstvoRV-2026-11-26-224158.26.11.26.0-910.upg",
-    "novosti":  "https://github.com/SP-VOJVODIC/public/releases/download/26.11.26.0.910/Novosti-26.11.26.0-910.pdf",
-    "notes":  "- Dashboard - elementi za upravu sa prefiksom Uprava\n- Fiskalizacija - račun se ne može fiskalizovati dva puta\n- Prijava - panel tastature poslije promjene korisnika",
-    "download_page":  "https://github.com/SP-VOJVODIC/Public/releases/latest"
+    "version":  "26.12.2.0-913",
+    "asset_name":  "KnjigovodstvoRV-2026-12-02-214613 (26.12.2.0-913).upg",
+    "download_url":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.2.0.913/KnjigovodstvoRV-2026-12-02-214613.26.12.2.0-913.upg",
+    "novosti":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.2.0.913/Novosti-26.12.2.0-913.pdf",
+    "notes":  "- Tehnička priprema za automatsku nadogradnju programa\n- Dashboard - kupci kojih nema po broju dana iz šifarnika kupca",
+    "download_page":  "https://github.com/SP-VOJVODIC/Public/releases/latest",
+    "sha256":  "2bae4ed78edc13ad2ddc8f540ecd9deacf5527f564fcd3534e075d3b73daa1c8"
 }
