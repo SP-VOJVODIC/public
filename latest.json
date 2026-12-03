@@ -1,10 +1,10 @@
 {
     "product":  "Knjigovodstvo",
-    "version":  "26.12.2.0-913",
-    "asset_name":  "KnjigovodstvoRV-2026-12-02-214613 (26.12.2.0-913).upg",
-    "download_url":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.2.0.913/KnjigovodstvoRV-2026-12-02-214613.26.12.2.0-913.upg",
-    "novosti":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.2.0.913/Novosti-26.12.2.0-913.pdf",
-    "notes":  "- Tehnička priprema za automatsku nadogradnju programa\n- Dashboard - kupci kojih nema po broju dana iz šifarnika kupca",
+    "version":  "26.12.3.0-915",
+    "asset_name":  "KnjigovodstvoRV-2026-12-03-071653 (26.12.3.0-915).upg",
+    "download_url":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.3.0.915/KnjigovodstvoRV-2026-12-03-071653.26.12.3.0-915.upg",
+    "novosti":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.3.0.915/Novosti-26.12.3.0-915.pdf",
+    "notes":  "- Zadaci dashboarda - legenda za SQL upit i uputstvo\n- Automatska nadogradnja - novi help i na računarima korisnika",
     "download_page":  "https://github.com/SP-VOJVODIC/Public/releases/latest",
-    "sha256":  "2bae4ed78edc13ad2ddc8f540ecd9deacf5527f564fcd3534e075d3b73daa1c8"
+    "sha256":  "397a800cb014a24abca4f18e409edb6da7ad11ce15d76d91899b23e621e50b58"
 }
