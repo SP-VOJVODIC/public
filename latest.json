@@ -1,10 +1,10 @@
 {
     "product":  "Knjigovodstvo",
-    "version":  "26.12.3.1-915",
-    "asset_name":  "KnjigovodstvoRV-2026-12-03-190300 (26.12.3.1-915).upg",
-    "download_url":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.3.1.915/KnjigovodstvoRV-2026-12-03-190300.26.12.3.1-915.upg",
-    "novosti":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.3.1.915/Novosti-26.12.3.1-915.pdf",
-    "notes":  "- Automatska nadogradnja - obavještenje o završetku",
+    "version":  "26.12.3.2-915",
+    "asset_name":  "KnjigovodstvoRV-2026-12-03-193106 (26.12.3.2-915).upg",
+    "download_url":  "https://github.com/SP-VOJVODIC/public/releases/download/26.12.3.2.915/KnjigovodstvoRV-2026-12-03-193106.26.12.3.2-915.upg",
+    "novosti":  "",
+    "notes":  "Verzija 26.12.3.2-915",
     "download_page":  "https://github.com/SP-VOJVODIC/Public/releases/latest",
-    "sha256":  "aca2e11506c101d82f827b3f1ecdf7edd9c9bd2b24df25cdc072fd7db97b9150"
+    "sha256":  "5faed96b033bcf43b628068ff64c9643f7be1c3c73b8df572186f1f39d4c338a"
 }
